@@ -1,8 +1,6 @@
-::: tip
-**API endpoint**: `/api`
-
-e.g. <https://blog-now.vercel.app/api>
-:::
+> **API endpoint**: `/api`
+> 
+> e.g. <https://blog-now.vercel.app/api>
 
 **Table of Contents**
 [[toc]]
@@ -10,11 +8,9 @@ e.g. <https://blog-now.vercel.app/api>
 
 ## Authorization
 
-::: tip
-The endpoints marked :heavy_exclamation_mark: **require login**.
-
-The endpoints marked :bangbang: may need auth level **higher** than `1`.
-:::
+> The endpoints marked :heavy_exclamation_mark: **require login**.
+> 
+> The endpoints marked :bangbang: may need auth level **higher** than `1`.
 
 Get the personal token from `/user/auth/sign-in` API.
 
